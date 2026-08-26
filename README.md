@@ -8,6 +8,14 @@ coursework, vivas, and portfolio demos alike.
 
 ---
 
+## 🌐 Live Demo
+
+👉 [Try the Live Demo](https://ashumulik06.github.io/CoffeeVending-DFA/)
+
+## 📂 GitHub Repository
+
+👉 [View Source Code](https://github.com/ashumulik06/CoffeeVending-DFA)
+
 ## 1. Project Overview
 
 The app pairs a realistic coffee vending machine (left panel) with a live
